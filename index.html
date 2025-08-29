@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>CET138 · Full Stack Development ePortfolio</title>
+  <style>
+    :root {
+      --brand: #0d6efd;
+      --bg-soft: #f5f7fb;
+      --dark: #1a1a1a;
+    }
+    body {
+      font-family: system-ui, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background: #fff;
+      color: var(--dark);
+    }
+    header, section, footer {
+      padding: 60px 20px;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: white;
+      border-bottom: 1px solid #ddd;
+      padding: 10px 20px;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      gap: 1rem;
+    }
+    nav a {
+      text-decoration: none;
+      color: var(--dark);
+      font-weight: 500;
+    }
+    nav a:hover { color: var(--brand); }
+
+    header {
+      background: linear-gradient(120deg, #e9f2ff, #fff);
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2.25rem;
+      margin-bottom: .5rem;
+    }
+    header p {
+      max-width: 600px;
+      margin: 0 auto 1rem;
+    }
+    header a {
+      display: inline-block;
+      background: var(--brand);
+      color: white;
+      padding: .75rem 1.25rem;
+      border-radius: .5rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      font-size: 1.75rem;
+      margin-bottom: .5rem;
+      color: var(--brand);
+    }
+    .alt { background: var(--bg-soft); }
+
+    pre {
+      background: #0b1020;
+      color: #e6e6e6;
+      padding: 1rem;
+      border-radius: .5rem;
+      overflow-x: auto;
+    }
+
+    .card {
+      border: 1px solid #ddd;
+      border-radius: .5rem;
+      padding: 1rem;
+      margin-bottom: 1rem;
+      background: white;
+    }
+    .card img { max-width: 100%; border-radius: .5rem; }
+
+    .grid {
+      display: grid;
+      gap: 1rem;
+    }
+    @media(min-width:600px){
+      .grid-3 { grid-template-columns: repeat(3,1fr); }
+      .grid-2 { grid-template-columns: repeat(2,1fr); }
+    }
+
+    footer {
+      background: var(--brand);
+      color: white;
+      text-align: center;
+    }
+    footer a {
+      color: white;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <strong>CET138 Portfolio</strong>
+    <ul>
+      <li><a href="#overview">Full Stack</a></li>
+      <li><a href="#html">HTML</a></li>
+      <li><a href="#css">CSS</a></li>
+      <li><a href="#bootstrap">Bootstrap</a></li>
+      <li><a href="#javascript">JavaScript</a></li>
+    </ul>
+  </nav>
+
+  <!-- Header -->
+  <header id="top">
+    <h1>Full Stack Development ePortfolio</h1>
+    <p>A compact, hands-on tour through five pillars: <strong>Full Stack fundamentals, HTML, CSS, Bootstrap, and JavaScript</strong>.</p>
+    <a href="#overview">Start Exploring</a>
+  </header>
+
+  <!-- Section: Full Stack -->
+  <section id="overview" class="alt">
+    <h2>What is Full Stack Development?</h2>
+    <p>Full stack developers work across the <strong>front end</strong>, the <strong>back end</strong>, and the <strong>database</strong>. Many teams also include <strong>DevOps</strong>.</p>
+    <ul>
+      <li><strong>Front-End:</strong> HTML builds structure, CSS styles it, JavaScript adds behavior.</li>
+      <li><strong>Back-End:</strong> Handles requests, authentication, business rules.</li>
+      <li><strong>Database:</strong> Persists data.</li>
+      <li><strong>DevOps:</strong> Deployment & CI/CD.</li>
+    </ul>
+    <p><em>Tip: Start with the front end, then learn a back-end runtime and a database.</em></p>
+  </section>
+
+  <!-- Section: HTML -->
+  <section id="html">
+    <h2>HTML: Structure of the Web</h2>
+    <p>HTML organizes content with headings, paragraphs, links, images, and lists.</p>
+    <pre>&lt;!doctype html&gt;
+&lt;html&gt;
+  &lt;head&gt;&lt;title&gt;Sample&lt;/title&gt;&lt;/head&gt;
+  &lt;body&gt;
+    &lt;h1&gt;My Article&lt;/h1&gt;
+    &lt;p&gt;This is a paragraph with a &lt;a href="#"&gt;link&lt;/a&gt;.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</pre>
+    <div class="card">
+      <h3>Rendered Example</h3>
+      <article>
+        <h4>My Article</h4>
+        <p>This is a paragraph with a <a href="#">link</a>.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Section: CSS -->
+  <section id="css" class="alt">
+    <h2>CSS: Presentation & Layout</h2>
+    <p>CSS controls colors, typography, spacing, and layout.</p>
+    <pre>body { font-family: sans-serif; }
+.article-title { color: blue; }
+.card-demo { border: 1px solid gray; padding: 1rem; }</pre>
+    <div class="card">
+      <h3 class="article-title">A Styled Card</h3>
+      <p>This box is styled with borders and spacing using CSS.</p>
+    </div>
+  </section>
+
+  <!-- Section: Bootstrap -->
+  <section id="bootstrap">
+    <h2>Bootstrap: Rapid UI Components</h2>
+    <p>Bootstrap provides pre-built, responsive components (grid, cards, navbars, modals).</p>
+    <pre>&lt;div class="row"&gt;
+  &lt;div class="col"&gt;
+    &lt;div class="card"&gt;...&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+    <div class="grid grid-3">
+      <div class="card">
+        <h4>Alpha</h4>
+        <p>Responsive grid layout (without Bootstrap here).</p>
+        <img src="https://picsum.photos/seed/a/400/240" alt="">
+      </div>
+      <div class="card">
+        <h4>Bravo</h4>
+        <p>Cards align side by side on wide screens.</p>
+        <img src="https://picsum.photos/seed/b/400/240" alt="">
+      </div>
+      <div class="card">
+        <h4>Charlie</h4>
+        <p>Utilities help control spacing, borders, and more.</p>
+        <img src="https://picsum.photos/seed/c/400/240" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: JavaScript -->
+  <section id="javascript" class="alt">
+    <h2>JavaScript: Behavior & Interactivity</h2>
+    <p>JavaScript lets pages react to input, fetch data, and update the DOM.</p>
+    <pre>// Counter (concept only)
+let count = 0;
+count++;
+
+// Email validation (concept only)
+if (/.*@.*\..*/.test(email)) { ... }</pre>
+    <div class="card">
+      <h3>Interactive Demo (static version)</h3>
+      <button>Increment</button>
+      <span>Count: 0</span>
+      <div>
+        <label>Email</label>
+        <input type="email" placeholder="you@example.com">
+        <small>Type an email address…</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <h5>CET138 Full Stack Development ePortfolio</h5>
+    <p>Built with HTML and CSS only.<br>© 2025 Sagil Nepal. All rights reserved.
+</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+</body>
+</html>
